@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan - Heritage, Democracy & Culture</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #0d7377;
+            --secondary-green: #14a085;
+            --accent-cream: #f4f1de;
+            --dark-blue: #2c3e50;
+            --light-gray: #f8f9fa;
+            --text-dark: #2d3748;
+            --gold-accent: #ffd60a;
+            --white: #ffffff;
+            --shadow-light: rgba(0, 0, 0, 0.1);
+            --shadow-medium: rgba(0, 0, 0, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        .navbar-custom {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px var(--shadow-light);
+            transition: all 0.3s ease;
+        }
+
+        .navbar-custom.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            padding: 0.5rem 0;
+        }
+
+        .navbar-brand-custom {
+            font-weight: 800;
+            font-size: 1.8rem;
+            color: var(--primary-green) !important;
+            text-decoration: none;
+			padding-top:10px 0px;
+			
+			 }
+
+        .nav-link-custom {
+            color: var(--text-dark) !important;
+            font-weight: 500;
+            margin: 0 15px;
+            position: relative;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .nav-link-custom::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-green), var(--secondary-green));
+            transition: width 0.3s ease;
+        }
+
+        .nav-link-custom:hover::after,
+        .nav-link-custom.active::after {
+            width: 100%;
+        }
+
+        .nav-link-custom:hover {
+            color: var(--primary-green) !important;
+        }
+
+        /* Hero Section */
+        .hero-modern {
+            min-height: 70vh;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--secondary-green) 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            border: 1px solid red;
+            padding: 150px 0px;
+        }
+
+        .hero-modern::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+        }
+
+        .hero-content-modern {
+            position: relative;
+            z-index: 2;
+            color: white;
+        }
+
+        .hero-title-modern {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero-subtitle-modern {
+            font-size: 1.4rem;
+            font-weight: 300;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .btn-modern {
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.4s ease;
+            border: none;
+            position: relative;
+            overflow: hidden;
+			margin:10px;
+        }
+
+        .btn-primary-modern {
+            background: var(--gold-accent);
+            color: var(--text-dark);
+        }
+
+        .btn-primary-modern:hover {
+            background: var(--gold-accent);
+            color: var(--text-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 214, 10, 0.4);
+        }
+
+        .btn-outline-modern {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+			margin:7px;
+        }
+
+        .btn-outline-modern:hover {
+            background: white;
+            color: var(--primary-green);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+			
+        }
+
+        /* Section Styles */
+        .section-modern {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-title-modern {
+            font-size: 3rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--primary-green);
+        }
+
+        .section-subtitle-modern {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            opacity: 0.7;
+            margin-bottom: 4rem;
+        }
+
+        /* Card Styles */
+        .card-modern {
+            background: white;
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px var(--shadow-light);
+            transition: all 0.4s ease;
+            overflow: hidden;
+            height: 100%;
+			margin-left:12px;
+        }
+
+        .card-modern:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 60px var(--shadow-medium);
+        }
+
+        .card-body-modern {
+            padding: 2.5rem;
+        }
+
+        .card-icon-modern {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-green));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: white;
+            font-size: 2rem;
+        }
+
+        /* Timeline Styles */
+        .timeline-modern {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        .timeline-item-modern {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 5px 25px var(--shadow-light);
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-item-modern:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 40px var(--shadow-medium);
+        }
+
+        .timeline-year-modern {
+            position: absolute;
+            left: -90px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-green));
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        /* Province Cards */
+        .province-card-modern {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 15px 50px var(--shadow-light);
+            transition: all 0.4s ease;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .province-card-modern:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 70px var(--shadow-medium);
+        }
+
+        .province-card-modern::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary-green), var(--secondary-green), var(--gold-accent));
+        }
+
+        .province-img-modern {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        .province-content-modern {
+            padding: 2rem;
+        }
+
+        /* Culture Grid */
+        .culture-grid-modern {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .culture-item-modern {
+            background: white;
+            border-radius: 20px;
+            padding: 2.5rem;
+            text-align: center;
+            box-shadow: 0 10px 40px var(--shadow-light);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .culture-item-modern::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(13, 115, 119, 0.05), transparent);
+            transform: rotate(-45deg);
+            transition: all 0.6s ease;
+            opacity: 0;
+        }
+
+        .culture-item-modern:hover::before {
+            opacity: 1;
+            transform: rotate(-45deg) translate(50%, 50%);
+        }
+
+        .culture-item-modern:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px var(--shadow-medium);
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-green));
+            color: white;
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .stats-card {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .stats-card:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .stats-number {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            color: var(--gold-accent);
+        }
+
+        /* Footer */
+        .footer-modern {
+            background: var(--dark-blue);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-section h5 {
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--gold-accent);
+        }
+
+        .footer-link {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-link:hover {
+            color: var(--gold-accent);
+            padding-left: 10px;
+        }
+
+        /* Floating Elements */
+        .floating-element {
+            position: absolute;
+            opacity: 0.1;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-element:nth-child(2) { animation-delay: -2s; }
+        .floating-element:nth-child(3) { animation-delay: -4s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title-modern {
+                font-size: 2.5rem;
+            }
+            
+            .section-title-modern {
+                font-size: 2rem;
+            }
+            
+            .timeline-year-modern {
+                position: relative;
+                left: 0;
+                top: 0;
+                transform: none;
+                display: inline-block;
+                margin-bottom: 1rem;
+            }
+            
+            .culture-grid-modern {
+                grid-template-columns: 1fr;
+            }
+            
+            .btn-modern {
+                padding: 12px 30px;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Loading Animation */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-up.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--light-gray);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-green));
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-green);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-custom">
+        <div class="container">
+            <a class="navbar-brand-custom" href="#home">
+                <i class="fas fa-crescent-moon me-2"></i>Pakistan
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link-custom " href="#Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="#Independence">Independence</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="#Democracy">Democracy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="#Culture">Culture</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="#Provinces">Provinces</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-modern">
+        <div class="floating-element" style="top: 10%; left: 10%;">
+            <i class="fas fa-star" style="font-size: 3rem; color: rgba(255,255,255,0.1);"></i>
+        </div>
+        <div class="floating-element" style="top: 20%; right: 15%;">
+            <i class="fas fa-mosque" style="font-size: 4rem; color: rgba(255,255,255,0.1);"></i>
+        </div>
+        <div class="floating-element" style="bottom: 20%; left: 20%;">
+            <i class="fas fa-mountain" style="font-size: 2.5rem; color: rgba(255,255,255,0.1);"></i>
+        </div>
+        
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content-modern fade-in-up">
+                        <h1 class="hero-title-modern">Discover Pakistan</h1>
+                        <p class="hero-subtitle-modern">A Journey Through Heritage, Democracy & Cultural Diversity</p>
+                        <p class="mb-4" style="font-size: 1.1rem; opacity: 0.9;">
+                            Explore the magnificent landscapes, rich traditions, and democratic evolution of the Islamic Republic of Pakistan - where ancient civilizations meet modern aspirations.
+                        </p>
+                        <div class="mt-4">
+                            <a href="#independence" class="btn btn-primary-modern btn-modern me-3">
+                                <i class="fas fa-flag me-2"></i>Explore Heritage
+                            </a>
+                            <a href="#culture" class="btn btn-outline-modern btn-modern">
+                                <i class="fas fa-heart me-2"></i>Cultural Journey
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="text-center fade-in-up">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/45a8c5d0-d677-47a7-927e-1fc82d117c8d.png" alt="Stunning aerial view of Badshahi Mosque illuminated at golden hour with intricate Mughal architecture red sandstone walls and white marble domes against the vibrant Lahore skyline" class="img-fluid" style="border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.3);">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Independence Section -->
+    <section id="independence" class="section-modern" style="background: var(--light-gray);">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-up">
+                <h2 class="section-title-modern">Path to Independence</h2>
+                <p class="section-subtitle-modern">The remarkable journey from vision to reality - August 14, 1947</p>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-lg-6 fade-in-up">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/204242a5-4c3b-4e5e-b363-373f8ef3c7d1.png" alt="Historic black and white photograph of Muhammad Ali Jinnah delivering an inspiring speech to thousands of supporters during Pakistan independence movement with Pakistani flags prominently displayed" class="img-fluid" style="border-radius: 15px;">
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <h3 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1.5rem;">The Vision Realized</h3>
+                    <p class="lead" style="color: var(--text-dark); margin-bottom: 1.5rem;">
+                        From the ashes of colonial rule emerged a nation built on the ideals of freedom, justice, and Islamic principles.
+                    </p>
+                    <p style="margin-bottom: 1.5rem;">
+                        The Pakistan Movement represented one of the most significant political achievements of the 20th century. Led by visionary leaders like Muhammad Ali Jinnah, Allama Iqbal, and countless freedom fighters, the movement transformed from an idea into a sovereign nation.
+                    </p>
+                    <p>
+                        The Two-Nation Theory provided the intellectual foundation, arguing that Muslims and Hindus constituted separate nations with distinct cultures, religions, and social customs, necessitating separate homelands for their full development.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-modern fade-in-up">
+                <div class="timeline-item-modern">
+                    <div class="timeline-year-modern">1906</div>
+                    <h4 style="color: var(--primary-green); font-weight: 600;">All-India Muslim League Formation</h4>
+                    <p>Established in Dhaka to safeguard Muslim political rights and interests in the Indian subcontinent, marking the beginning of organized Muslim political representation.</p>
+                </div>
+                
+                <div class="timeline-item-modern">
+                    <div class="timeline-year-modern">1930</div>
+                    <h4 style="color: var(--primary-green); font-weight: 600;">Allama Iqbal's Vision</h4>
+                    <p>The philosopher-poet presented his historic Allahabad Address, articulating the concept of separate Muslim states and inspiring the Pakistan movement.</p>
+                </div>
+                
+                <div class="timeline-item-modern">
+                    <div class="timeline-year-modern">1940</div>
+                    <h4 style="color: var(--primary-green); font-weight: 600;">Lahore Resolution</h4>
+                    <p>The Pakistan Resolution formally demanded the creation of independent Muslim states, laying the constitutional foundation for Pakistan.</p>
+                </div>
+                
+                <div class="timeline-item-modern">
+                    <div class="timeline-year-modern">1947</div>
+                    <h4 style="color: var(--primary-green); font-weight: 600;">Independence Day</h4>
+                    <p>Pakistan achieved independence on August 14, 1947, with Muhammad Ali Jinnah becoming the first Governor-General of the new nation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Democracy Section -->
+    <section id="democracy" class="section-modern">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-up">
+                <h2 class="section-title-modern">Democratic Evolution</h2>
+                <p class="section-subtitle-modern">Building institutions, strengthening democracy, empowering citizens</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="card-modern fade-in-up">
+                        <div class="card-body-modern">
+                            <div class="card-icon-modern">
+                                <i class="fas fa-vote-yea"></i>
+                            </div>
+                            <h4 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Electoral Democracy</h4>
+                            <p>Pakistan operates a federal parliamentary system with regular elections ensuring representation at national, provincial, and local levels through transparent democratic processes.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="card-modern fade-in-up">
+                        <div class="card-body-modern">
+                            <div class="card-icon-modern">
+                                <i class="fas fa-balance-scale"></i>
+                            </div>
+                            <h4 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Constitutional Framework</h4>
+                            <p>The 1973 Constitution establishes Pakistan as a federal republic, guaranteeing fundamental rights, separation of powers, and democratic governance principles.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="card-modern fade-in-up">
+                        <div class="card-body-modern">
+                            <div class="card-icon-modern">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Civil Society</h4>
+                            <p>A dynamic civil society, independent media, and robust judiciary work together to strengthen democratic institutions and protect citizen rights.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-6 fade-in-up">
+                    <h3 style="color: var(--primary-green); font-weight: 600; margin-bottom: 2rem;">Democratic Milestones</h3>
+                    <div class="timeline-item-modern" style="margin: 1rem 0; padding: 1.5rem;">
+                        <h5 style="color: var(--secondary-green);">1970 - Universal Suffrage</h5>
+                        <p>First general elections based on one-person, one-vote principle</p>
+                    </div>
+                    <div class="timeline-item-modern" style="margin: 1rem 0; padding: 1.5rem;">
+                        <h5 style="color: var(--secondary-green);">1973 - Constitutional Adoption</h5>
+                        <p>Unanimous approval of Pakistan's permanent constitution</p>
+                    </div>
+                    <div class="timeline-item-modern" style="margin: 1rem 0; padding: 1.5rem;">
+                        <h5 style="color: var(--secondary-green);">2008 - Democratic Restoration</h5>
+                        <p>Return to civilian democratic governance after military rule</p>
+                    </div>
+                    <div class="timeline-item-modern" style="margin: 1rem 0; padding: 1.5rem;">
+                        <h5 style="color: var(--secondary-green);">2013 - Peaceful Transition</h5>
+                        <p>Historic first civilian-to-civilian transfer of power</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e48ad5c5-b648-4823-b991-bc1d00503cb2.png" alt="Majestic Pakistan Parliament House with distinctive Islamic architecture featuring white domes minarets and modern government buildings with Pakistani flag waving proudly in the foreground on a clear sunny day" class="img-fluid" style="border-radius: 15px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section id="culture" class="section-modern" style="background: var(--light-gray);">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-up">
+                <h2 class="section-title-modern">Cultural Tapestry</h2>
+                <p class="section-subtitle-modern">Where ancient traditions meet contemporary expressions</p>
+            </div>
+
+            <div class="culture-grid-modern">
+                <div class="culture-item-modern fade-in-up">
+                    <div class="card-icon-modern" style="margin: 0 auto 1.5rem;">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h4 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Music & Arts</h4>
+                    <p>From soul-stirring Qawwali and classical Ghazals to contemporary fusion, Pakistan's musical landscape reflects its diverse cultural heritage and artistic innovation.</p>
+                </div>
+                
+                <div class="culture-item-modern fade-in-up">
+                    <div class="card-icon-modern" style="margin: 0 auto 1.5rem;">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h4 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Culinary Heritage</h4>
+                    <p>Pakistani cuisine blends aromatic spices with rich flavors, featuring iconic dishes like Biryani, Karahi, and Nihari that tell stories of cultural fusion.</p>
+                </div>
+                
+                <div class="culture-item-modern fade-in-up">
+                    <div class="card-icon-modern" style="margin: 0 auto 1.5rem;">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <h4 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Architecture</h4>
+                    <p>Islamic architecture flourishes with magnificent mosques, forts, and monuments showcasing Mughal grandeur and contemporary Islamic design principles.</p>
+                </div>
+                
+                <div class="culture-item-modern fade-in-up">
+                    <div class="card-icon-modern" style="margin: 0 auto 1.5rem;">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h4 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Linguistic Diversity</h4>
+                    <p>Urdu serves as the national language while regional languages like Punjabi, Sindhi, Pashto, and Balochi preserve local cultural identities.</p>
+                </div>
+                
+                <div class="culture-item-modern fade-in-up">
+                    <div class="card-icon-modern" style="margin: 0 auto 1.5rem;">
+                        <i class="fas fa-feather-alt"></i>
+                    </div>
+                    <h4 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Literature</h4>
+                    <p>Pakistan has produced world-renowned poets and writers like Allama Iqbal and Faiz Ahmed Faiz, contributing significantly to global literature.</p>
+                </div>
+                
+                <div class="culture-item-modern fade-in-up">
+                    <div class="card-icon-modern" style="margin: 0 auto 1.5rem;">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h4 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Traditional Attire</h4>
+                    <p>The elegant Shalwar Kameez represents Pakistani fashion, with regional variations showcasing intricate embroidery and cultural motifs.</p>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-4 fade-in-up">
+                    <div class="text-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e1c813c5-1a18-4339-ab1d-7422eb18b860.png" alt="Vibrant Pakistani truck art displaying elaborate floral motifs geometric patterns and brilliant colors on a beautifully decorated traditional truck in bustling Karachi streets" class="img-fluid mb-3" style="border-radius: 15px;">
+                        <h5 style="color: var(--primary-green); font-weight: 600;">Truck Art Tradition</h5>
+                        <p>Colorful mobile galleries showcasing Pakistan's folk art heritage</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 fade-in-up">
+                    <div class="text-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/355444f6-0b21-40b9-a549-437734ea3a1a.png" alt="Passionate Qawwali performance with traditional musicians playing tabla harmonium and singing soulfully at an atmospheric Sufi shrine with devoted audience members" class="img-fluid mb-3" style="border-radius: 15px;">
+                        <h5 style="color: var(--primary-green); font-weight: 600;">Qawwali Heritage</h5>
+                        <p>Spiritual music that transcends boundaries and touches souls</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 fade-in-up">
+                    <div class="text-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fd2f9336-7039-4e60-be72-0c88151fe283.png" alt="Elegant display of Pakistani handicrafts featuring intricate embroidered textiles ornate brass work ceramic pottery and luxurious hand-woven carpets at traditional artisan bazaar" class="img-fluid mb-3" style="border-radius: 15px;">
+                        <h5 style="color: var(--primary-green); font-weight: 600;">Artisan Crafts</h5>
+                        <p>Masterful handicrafts preserving centuries-old traditions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Provinces Section -->
+    <section id="provinces" class="section-modern">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-up">
+                <h2 class="section-title-modern">Provincial Treasures</h2>
+                <p class="section-subtitle-modern">Diverse regions, unique specialties, shared heritage</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="province-card-modern fade-in-up">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7417cd93-7d7f-4139-8084-036884b45a10.png" alt="Expansive green wheat fields of Punjab province with golden harvest ready crops traditional farming equipment and farmers working under clear blue skies during peak agricultural season" class="province-img-modern">
+                        <div class="province-content-modern">
+                            <h3 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Punjab - The Heartland</h3>
+                            <p><strong>Capital:</strong> Lahore</p>
+                            <p><strong>Specialties:</strong> Agricultural powerhouse producing wheat, rice, and cotton; textile industry; sports goods manufacturing; Mughal architectural heritage</p>
+                            <p><strong>Highlights:</strong> Shalimar Gardens, Badshahi Mosque, vibrant Punjabi culture, and Pakistan's economic backbone</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="province-card-modern fade-in-up">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/06248d7b-a14c-4355-8307-74782f751049.png" alt="Ancient archaeological ruins of Mohenjo-daro in Sindh province showing sophisticated urban planning with well-preserved brick structures and drainage systems from Indus Valley Civilization" class="province-img-modern">
+                        <div class="province-content-modern">
+                            <h3 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Sindh - Ancient Wisdom</h3>
+                            <p><strong>Capital:</strong> Karachi</p>
+                            <p><strong>Specialties:</strong> Maritime trade through Karachi port; petroleum industry; traditional Ajrak textiles; Indus Valley civilization heritage</p>
+                            <p><strong>Highlights:</strong> Mohenjo-daro archaeological site, Sufi shrines, and Pakistan's commercial hub</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="province-card-modern fade-in-up">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d5226057-013b-4a06-a8a6-264c2611441e.png" alt="Spectacular mountain landscape of Khyber Pakhtunkhwa featuring snow-capped Hindu Kush peaks traditional Pashtun architecture and terraced valleys with authentic tribal settlements" class="province-img-modern">
+                        <div class="province-content-modern">
+                            <h3 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Khyber Pakhtunkhwa - Gateway</h3>
+                            <p><strong>Capital:</strong> Peshawar</p>
+                            <p><strong>Specialties:</strong> Mountain tourism; emerald mining; dry fruits production; rich Pashtun cultural traditions</p>
+                            <p><strong>Highlights:</strong> Historic Khyber Pass, beautiful Swat Valley, Gandhara Buddhist heritage, legendary Pashtun hospitality</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="province-card-modern fade-in-up">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6b3dc7e5-d9a8-4546-94cf-822989716d37.png" alt="Vast desert landscape of Balochistan province with traditional Balochi nomadic tents rugged mountain ranges and copper-tinted terrain showcasing the unique geographical beauty" class="province-img-modern">
+                        <div class="province-content-modern">
+                            <h3 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Balochistan - Resource Rich</h3>
+                            <p><strong>Capital:</strong> Quetta</p>
+                            <p><strong>Specialties:</strong> Natural gas reserves; mineral wealth; traditional handicrafts; distinctive Balochi culture</p>
+                            <p><strong>Highlights:</strong> Strategic Gwadar Port, scenic Ziarat, abundant natural resources, unique cultural traditions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="province-card-modern fade-in-up">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6a390714-76b0-497c-b888-df0e431f64db.png" alt="Breathtaking mountain scenery of Gilgit-Baltistan featuring towering K2 peak pristine glaciers traditional mountain villages and blooming apricot orchards in spring season" class="province-img-modern">
+                        <div class="province-content-modern">
+                            <h3 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Gilgit-Baltistan - Mountain Paradise</h3>
+                            <p><strong>Capital:</strong> Gilgit</p>
+                            <p><strong>Specialties:</strong> Adventure tourism; mountaineering; dried fruits cultivation; stunning natural landscapes</p>
+                            <p><strong>Highlights:</strong> K2 peak, Hunza Valley, Fairy Meadows, Karakoram Highway to China</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+                    <div class="province-card-modern fade-in-up">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ae261a37-a534-4669-92ed-8b72614d4e57.png" alt="Modern cityscape of Islamabad capital territory showing contemporary Islamic architecture government buildings and lush green Margalla Hills providing scenic backdrop to planned city design" class="province-img-modern">
+                        <div class="province-content-modern">
+                            <h3 style="color: var(--primary-green); font-weight: 600; margin-bottom: 1rem;">Islamabad - Capital Territory</h3>
+                            <p><strong>Capital:</strong> Islamabad</p>
+                            <p><strong>Specialties:</strong> Federal government administration; modern urban planning; educational excellence; diplomatic center</p>
+                            <p><strong>Highlights:</strong> Faisal Mosque, planned city design, political center, international diplomatic presence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stats-card fade-in-up">
+                        <div class="stats-number counter" data-target="4">0</div>
+                        <h5>Provinces</h5>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stats-card fade-in-up">
+                        <div class="stats-number counter" data-target="70">0</div>
+                        <h5>Languages</h5>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stats-card fade-in-up">
+                        <div class="stats-number counter" data-target="230">0</div>
+                        <h5>Million Population</h5>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stats-card fade-in-up">
+                        <div class="stats-number" style="font-size: 2rem;">881,913</div>
+                        <h5>Area (km²)</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-section">
+                        <h5><i class="fas fa-crescent-moon me-2"></i>Pakistan Heritage</h5>
+                        <p style="color: rgba(255,255,255,0.8); line-height: 1.8;">
+                            Celebrating the extraordinary journey of Pakistan - a nation built on the foundations of unity, faith, and discipline. Discover our rich heritage, democratic values, and cultural diversity.
+                        </p>
+                        <div style="height: 4px; background: linear-gradient(90deg, var(--primary-green), var(--gold-accent)); border-radius: 2px; margin: 20px 0;"></div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-section">
+                        <h5>Explore Sections</h5>
+                        <a href="#independence" class="footer-link">Independence Movement</a>
+                        <a href="#democracy" class="footer-link">Democratic Journey</a>
+                        <a href="#culture" class="footer-link">Cultural Heritage</a>
+                        <a href="#provinces" class="footer-link">Provincial Diversity</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-section">
+                        <h5>National Identity</h5>
+                        <p style="color: rgba(255,255,255,0.8);"><strong>National Language:</strong> Urdu</p>
+                        <p style="color: rgba(255,255,255,0.8);"><strong>Official Language:</strong> English</p>
+                        <p style="color: rgba(255,255,255,0.8);"><strong>Independence:</strong> August 14, 1947</p>
+                        <p style="color: rgba(255,255,255,0.8);"><strong>National Motto:</strong> Unity, Faith, Discipline</p>
+                    </div>
+                </div>
+            </div>
+            <hr style="border-color: rgba(255,255,255,0.2); margin: 40px 0 20px;">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <p style="color: rgba(255,255,255,0.6); margin: 0;">
+                        © 2024 Pakistan Heritage Portal. Crafted with pride for the land of the pure.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scrolling and navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar-custom');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            // Active navigation links
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link-custom');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 150;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Counter animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter');
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const count = parseInt(counter.textContent);
+                const increment = target / 100;
+                
+                if (count < target) {
+                    counter.textContent = Math.ceil(count + increment);
+                    setTimeout(() => animateCounters(), 50);
+                }
+            });
+        }
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    
+                    // Trigger counter animation for stats section
+                    if (entry.target.closest('.stats-section')) {
+                        setTimeout(animateCounters, 500);
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in-up elements
+        document.querySelectorAll('.fade-in-up').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Initialize animations on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add initial animations
+            setTimeout(() => {
+                document.querySelectorAll('.hero-modern .fade-in-up').forEach(el => {
+                    el.classList.add('animate');
+                });
+            }, 300);
+        });
+
+        // Mobile menu close on link click
+        document.querySelectorAll('.nav-link-custom').forEach(link => {
+            link.addEventListener('click', () => {
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                if (navbarCollapse.classList.contains('show')) {
+                    navbarCollapse.classList.remove('show');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
